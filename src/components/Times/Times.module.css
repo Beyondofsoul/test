@@ -1,0 +1,229 @@
+.historicalBlock {
+  background: #f7f8fa;
+  border-radius: 24px;
+  padding: 48px 0 0 0;
+  margin: 40px auto;
+  max-width: 1200px;
+  min-height: 700px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 32px;
+  padding-left: 40px;
+}
+
+.titleLine {
+  display: inline-block;
+  width: 4px;
+  height: 36px;
+  background: linear-gradient(180deg, #4a6cf7 0%, #b43cff 100%);
+  margin-right: 16px;
+  border-radius: 2px;
+}
+
+.title h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2d3a5f;
+  margin: 0;
+}
+
+.circleArea {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 32px;
+  height: 400px;
+}
+
+.circle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 536px;
+  height: 530px;
+  border-radius: 50%;
+  border: 1.5px solid #e0e0e0;
+  background: transparent;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.lineVertical {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: #e0e0e0;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.lineHorizontal {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #e0e0e0;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.point {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #42567a;
+  border: none;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  display: block;
+  z-index: 2;
+}
+
+.pointActive {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #f4f5f9;
+  border: 2px solid #303e58;
+  box-shadow: 0 0 12px #b43cff33;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+
+.pointValue {
+  font-size: 20px;
+  color: #42567a;
+  font-weight: bold;
+  font-family: 'PT Sans', Arial, sans-serif;
+  line-height: 1;
+}
+
+.pointLabel {
+  position: absolute;
+  left: 50%;
+  top: -32px;
+  transform: translateX(0);
+  background: #fff;
+  border-radius: 12px;
+  padding: 2px 12px;
+  font-size: 16px;
+  color: #303e58;
+  font-weight: 500;
+  box-shadow: 0 2px 8px #00000010;
+  white-space: nowrap;
+  z-index: 4;
+}
+.years {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.yearLeft {
+  font-size: 200px;
+  font-weight: 700;
+  color: #4a6cf7;
+  line-height: 1;
+  margin-right: 40px;
+  letter-spacing: 2px;
+}
+
+.yearRight {
+  font-size: 200px;
+  font-weight: 700;
+  color: #ff6cb1;
+  line-height: 1;
+  margin-left: 40px;
+  letter-spacing: 2px;
+}
+
+.eventsArea {
+  margin-top: 32px;
+  padding: 0 40px;
+}
+
+.eventsHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px;
+  color: #2d3a5f;
+  margin-bottom: 24px;
+}
+
+.arrowLeft,
+.arrowRight {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f7f8fa;
+  border: 1.5px solid #bfc7d1;
+  color: #4a6cf7;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s, background 0.2s;
+  box-shadow: none;
+  cursor: pointer;
+  outline: none;
+  padding: 0;
+}
+
+.arrowLeft:hover,
+.arrowRight:hover {
+  border-color: #4a6cf7;
+  background: #fff;
+}
+
+.eventsList {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+.event {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #00000008;
+  padding: 24px;
+  min-width: 260px;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.eventYear {
+  font-size: 22px;
+  font-weight: 700;
+  color: #4a6cf7;
+  margin-bottom: 12px;
+}
+
+.eventTitle {
+  font-size: 16px;
+  color: #2d3a5f;
+  opacity: 0.85;
+  font-weight: 500;
+}
